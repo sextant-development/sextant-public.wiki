@@ -15,6 +15,10 @@ Auth-Level | User-Group | Plattforms
 </body>
 </html>
 
+
 * Alle requests “x-www-form-urlencoded” (in Header angegeben als ‘Content-Type’)
 * Authorisierungen immer mit “Bearer Token”: Keyword Bearer mit Leerzeichen vor Token. Beispiel: `'Authorization': 'Bearer refreshToken'`
 Bearer Token wird im Header als Key-Value Feld mit Key “Authorization” angegeben.
+
+# Login User
+GET `/api/auth/login`
